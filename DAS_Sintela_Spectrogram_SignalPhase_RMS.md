@@ -1,7 +1,7 @@
 
 <p align="center">
   <img
-    src="https://github.com/user-attachments/assets/b8b0b4c5-8f99-44cc-a89d-2c1d53c33704"
+    src="https://github.com/user-attachments/assets/5470c946-84d7-4c90-906e-b419c13188af"
     alt="Sintela DAS Channel 149 (475m optical path) PSD Spectrogram and Corresponding Signal "
     width="600"
   />
