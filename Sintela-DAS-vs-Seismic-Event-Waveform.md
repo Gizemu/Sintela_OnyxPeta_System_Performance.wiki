@@ -8,6 +8,6 @@
 </p>
 
 <p align="center">
-  <em>Figure 1. Event waveform comparison between Sintela DAS Channel 149
+  <em>Figure. Event waveform comparison between Sintela DAS Channel 149
   and Seismic Station ST02.</em>
 </p>
